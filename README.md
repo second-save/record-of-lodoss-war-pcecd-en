@@ -12,6 +12,8 @@ Unofficial English fan translation of **Record of Lodoss War** (ロードス島�
 | ![Battle](docs/img/battle.png) | ![Battle](docs/img/battle2.png) |
 | ![Intro cast](docs/img/cast.png) | ![Staff roll](docs/img/staffroll.png) |
 
+**Trailer:** [youtu.be/C-DTMzfc5DY](https://youtu.be/C-DTMzfc5DY)
+
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository
 holds no game data: you need your own dump of the Japanese disc.
 
