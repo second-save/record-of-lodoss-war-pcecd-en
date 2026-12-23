@@ -22,6 +22,8 @@ holds no game data: you need your own dump of the Japanese disc.
 All the text is in English, but the game has **not been played from start to finish**: the opening, the first
 town, shops, the camp menu, the world map, battles and the ending were checked in an emulator, the rest by tools.
 
+The sequel is at [record-of-lodoss-war-ii-pcecd-en](https://github.com/second-save/record-of-lodoss-war-ii-pcecd-en).
+
 ## Translation status
 
 | Part | Status |
