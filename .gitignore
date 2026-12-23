@@ -1,0 +1,10 @@
+build/
+release/
+rom/
+__pycache__/
+*.bin
+*.cue
+*.iso
+*.mss
+*.sav
+.DS_Store

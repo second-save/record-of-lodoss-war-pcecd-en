@@ -1,0 +1,19 @@
+Record of Lodoss War (PC Engine Super CD-ROM2, Hudson Soft, 1992): English translation
+https://github.com/second-save/record-of-lodoss-war-pcecd-en
+
+You need your own dump of the Japanese disc as BIN/CUE with one file per track (6 tracks).
+A single-.bin dump or a CHD will not work.
+
+  Track 2  45,464,160 bytes  SHA-1 2a2ecfcf2ef66f4ab306fb1520570a6beeda4422
+  Track 6  45,113,712 bytes  SHA-1 7485a3adbfb0958e27a97d2b043e7d2e6c531e01
+
+1. Apply track2.xdelta to "Record of Lodoss War (Japan) (Track 2).bin" and
+   track6.xdelta to "Record of Lodoss War (Japan) (Track 6).bin" with any xdelta3 patcher
+   (Delta Patcher, xdelta UI) or on the command line:
+     xdelta3 -d -s ORIGINAL track2.xdelta OUTPUT
+   Track 6 is the disc's spare copy of the data track: patch both.
+2. Put the two results in place of the original tracks, under the original file names.
+3. Load the original .cue. Start from a cold boot; savestates made on the Japanese disc
+   keep the old text.
+
+Tested in Mesen 2 with the Super CD-ROM2 System Card 3.0.
